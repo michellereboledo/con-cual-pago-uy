@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-11-29T15:58:09.010Z",
-  "candidateRules": 1865,
-  "verifiedRules": 1865,
+  "auditedAtISO": "2026-11-30T19:52:53.391Z",
+  "candidateRules": 1883,
+  "verifiedRules": 1883,
   "droppedRules": 0,
-  "merchants": 1080,
+  "merchants": 1090,
   "rulesByBank": {
     "BROU": 28,
-    "OCA": 46,
+    "OCA": 48,
     "BBVA": 443,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 400,
+    "SCOTIA": 416,
     "SANTANDER": 278
   },
   "rules": [
@@ -23223,6 +23223,228 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (Pura): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Rincón del Águila",
+      "ruleId": "rincon-del-aguila-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rincón del Águila): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Rincón del Águila",
+      "ruleId": "rincon-del-aguila-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rincón del Águila): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Monas",
+      "ruleId": "monas-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Monas): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Monas",
+      "ruleId": "monas-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Monas): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "CLUB DE PESCA en LA CORONILLA",
+      "ruleId": "club-de-pesca-en-la-coronilla-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (CLUB DE PESCA en LA CORONILLA): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "CLUB DE PESCA en LA CORONILLA",
+      "ruleId": "club-de-pesca-en-la-coronilla-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (CLUB DE PESCA en LA CORONILLA): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Adoquín",
+      "ruleId": "adoquin-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Adoquín): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Adoquín",
+      "ruleId": "adoquin-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Adoquín): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Rio Nikkei",
+      "ruleId": "rio-nikkei-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rio Nikkei): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Rio Nikkei",
+      "ruleId": "rio-nikkei-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rio Nikkei): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Viejo Blanco",
+      "ruleId": "viejo-blanco-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Viejo Blanco): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Viejo Blanco",
+      "ruleId": "viejo-blanco-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Viejo Blanco): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Rex Midori",
+      "ruleId": "rex-midori-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rex Midori): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Rex Midori",
+      "ruleId": "rex-midori-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rex Midori): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Don Quijote",
+      "ruleId": "don-quijote-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Don Quijote): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Don Quijote",
+      "ruleId": "don-quijote-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Don Quijote): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Coca-Cola",
+      "ruleId": "coca-cola-oca-credito-30",
+      "percentage": 30,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Coca-Cola): \"30% de dto. en refrescos seleccionados, en todos los tamaños — Promoción válida del 10/12/2026 al 07/01/27 en locales Scanntech adheridos. Aplica exclusivamente a productos seleccionados de Coca-Cola, Coca-Cola Zero, Coca-Cola Light, Fanta, Fa\""
+    },
+    {
+      "merchant": "Telepeaje TC - 26",
+      "ruleId": "telepeaje-tc-26-oca-credito-30",
+      "percentage": 30,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Telepeaje TC - 26): \"30% de dto. en 10 pasadas + TAG gratis — Hacé el débito de Telepeaje con tu Mastercard, pagá menos y llevate el TAG gratis. Con OCA tenés 10 pasadas con 30% de descuento cada una, válido por cuenta. Además, envío gratis d\""
     }
   ]
 }
