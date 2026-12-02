@@ -2414,5 +2414,93 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-11-16T16:40:21.338Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Acevedo_Pan_Y_Cafe.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "ea06c0f003a353f7b66680482c3305b93c063d9b5b41ef2c68813537a9a8dc61",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/MVC.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "ee5a921e928889b0e35903ee0974dfbe7a99bb092734aa4025833a9f5534a44f",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Mint.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "7ec6f6ea3ee90f2c6944539392912d972ceaa2b7020bcbbc7d03a36908e7d62e",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/parador-la-balsa.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "a5d77df7189efbc18c3514012ca03a874e3a3f8d164ff8927e664ee46d46ce9a",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Amici.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "ed4bdabccea5bd6eb4fc99ff058daf2bdc1d60c87b4d035691b589ea04d7aa8d",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/serlux.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "ab3045f3fb4604026dd0c5a9ac8b2de0972549ea366cf6f9161a0b306e863434",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/pueblo-tannat.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "c01fd12e65f567b6ac19f9e6ce5f98e5e6691e91aa8d034b3289fc9ca8f18ce6",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/Recicla.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "dde3613f1fb37ea01a5ddb5ec59dab97052a54b6e414ad1843ed7efb435c491f",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Dei_Vila.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "3d52ebb879a9911258251c7386537ee7734509a894e0b947e26e84e37cbaf670",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-parque-miramar.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "1a607c28f3ea982b9155ddc3721c7d61fdc897607f2e7f702112d7bfc8ed86a7",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Lo_de_Romero_Parrilla.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "14d255ab531b6d6c06de60d3fcf608730b251e5d641c9f5310add5bdd93dd728",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-02T03:52:15.258Z"
   }
 }
