@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-03T08:35:55.820Z",
-  "candidateRules": 1912,
-  "verifiedRules": 1912,
+  "auditedAtISO": "2026-12-04T15:36:34.418Z",
+  "candidateRules": 1914,
+  "verifiedRules": 1914,
   "droppedRules": 0,
-  "merchants": 1104,
+  "merchants": 1105,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 48,
     "BBVA": 465,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 420,
+    "SCOTIA": 422,
     "SANTANDER": 281
   },
   "rules": [
@@ -23803,6 +23803,31 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (ROCCO´S): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Rey",
+      "ruleId": "rey-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rey): \"25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium\""
+    },
+    {
+      "merchant": "Rey",
+      "ruleId": "rey-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rey): \"15% de ahorro tarjetas de crédito y débito\""
     }
   ]
 }
