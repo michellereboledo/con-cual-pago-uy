@@ -2502,5 +2502,13 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-02T03:52:15.258Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/Alto_Concepto.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "293870bf43a9b152b2b49592770ec069d455b7828074ae0b44161f1ebdacb74a",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-08T19:14:58.766Z"
   }
 }
