@@ -1,5 +1,5 @@
 {
-  "auditedAtISO": "2026-12-09T21:58:17.549Z",
+  "auditedAtISO": "2026-12-10T23:42:44.187Z",
   "candidateRules": 1916,
   "verifiedRules": 1916,
   "droppedRules": 0,
@@ -12865,7 +12865,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/mari-mada.html",
       "ok": true,
-      "evidence": "BBVA (Marí Madá): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-06-30)\""
+      "evidence": "BBVA (Marí Madá): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
     },
     {
       "merchant": "Marí Madá",
@@ -12877,7 +12877,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/mari-mada.html",
       "ok": true,
-      "evidence": "BBVA (Marí Madá): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-06-30)\""
+      "evidence": "BBVA (Marí Madá): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
     },
     {
       "merchant": "Helados Zero",
