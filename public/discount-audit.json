@@ -1,13 +1,13 @@
 {
-  "auditedAtISO": "2026-12-10T23:42:44.187Z",
-  "candidateRules": 1916,
-  "verifiedRules": 1916,
+  "auditedAtISO": "2026-12-12T00:04:03.830Z",
+  "candidateRules": 1918,
+  "verifiedRules": 1918,
   "droppedRules": 0,
-  "merchants": 1107,
+  "merchants": 1108,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 48,
-    "BBVA": 466,
+    "BBVA": 468,
     "MIDINERO": 2,
     "ITAU": 668,
     "SCOTIA": 422,
@@ -23855,6 +23855,31 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/Alto_Concepto.html",
       "ok": true,
       "evidence": "BBVA (Alto Concepto): \"30% Off con Tarjetas de Crédito Infinite, Platinum y Black (Vigencia: 2027-11-30)\""
+    },
+    {
+      "merchant": "Arazá",
+      "ruleId": "araza-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Araza.html",
+      "ok": true,
+      "evidence": "BBVA (Arazá): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-11-30)\""
+    },
+    {
+      "merchant": "Arazá",
+      "ruleId": "araza-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Araza.html",
+      "ok": true,
+      "evidence": "BBVA (Arazá): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-11-30)\""
     }
   ]
 }

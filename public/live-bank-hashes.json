@@ -2510,5 +2510,13 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-08T19:14:58.766Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Araza.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "dfe0536678b6edb27b7765688e0ea7541bfb762c4cad2d1e868f6e38afa9bb25",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-12T00:04:03.830Z"
   }
 }
