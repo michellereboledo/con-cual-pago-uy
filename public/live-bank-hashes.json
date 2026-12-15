@@ -2518,5 +2518,13 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-12T00:04:03.830Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "d903c00761521e5d9157ebd8f282d46b28f1e9aa82b59e48332a4f3b0b6615fd",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-15T03:03:08.248Z"
   }
 }

@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-13T22:30:01.337Z",
-  "candidateRules": 1918,
-  "verifiedRules": 1918,
+  "auditedAtISO": "2026-12-15T03:03:08.248Z",
+  "candidateRules": 1970,
+  "verifiedRules": 1970,
   "droppedRules": 0,
-  "merchants": 1108,
+  "merchants": 1142,
   "rulesByBank": {
     "BROU": 28,
-    "OCA": 48,
-    "BBVA": 468,
+    "OCA": 59,
+    "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 422,
+    "SCOTIA": 461,
     "SANTANDER": 282
   },
   "rules": [
@@ -9143,7 +9143,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/tecnologia/xiaomi.html",
       "ok": true,
-      "evidence": "BBVA (Xiaomi Uruguay): \"15% Off con Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black (Vigencia: 2026-11-08)\""
+      "evidence": "BBVA (Xiaomi Uruguay): \"15% Off con Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Infinite, Platinum y Black (Vigencia: 2026-12-24)\""
     },
     {
       "merchant": "Clementine Natural",
@@ -9861,27 +9861,27 @@
     },
     {
       "merchant": "TL SPORTS",
-      "ruleId": "tl-sports-bbva-platinum-30",
-      "percentage": 30,
+      "ruleId": "tl-sports-bbva-platinum-35",
+      "percentage": 35,
       "cards": [
         "bbva-platinum",
         "bbva-platinum-black"
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/TL_SPORT.html",
       "ok": true,
-      "evidence": "BBVA (TL SPORTS): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-07-31)\""
+      "evidence": "BBVA (TL SPORTS): \"35% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-24)\""
     },
     {
       "merchant": "TL SPORTS",
-      "ruleId": "tl-sports-bbva-credito-20",
-      "percentage": 20,
+      "ruleId": "tl-sports-bbva-credito-25",
+      "percentage": 25,
       "cards": [
         "bbva-credito",
         "bbva-gold"
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/TL_SPORT.html",
       "ok": true,
-      "evidence": "BBVA (TL SPORTS): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-07-31)\""
+      "evidence": "BBVA (TL SPORTS): \"25% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-24)\""
     },
     {
       "merchant": "Farmacia Parque Posadas",
@@ -12588,27 +12588,27 @@
     },
     {
       "merchant": "Glassy Waves",
-      "ruleId": "glassy-waves-bbva-platinum-30",
-      "percentage": 30,
+      "ruleId": "glassy-waves-bbva-platinum-35",
+      "percentage": 35,
       "cards": [
         "bbva-platinum",
         "bbva-platinum-black"
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/glassy-waves.html",
       "ok": true,
-      "evidence": "BBVA (Glassy Waves): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-02-28)\""
+      "evidence": "BBVA (Glassy Waves): \"35% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-24)\""
     },
     {
       "merchant": "Glassy Waves",
-      "ruleId": "glassy-waves-bbva-credito-20",
-      "percentage": 20,
+      "ruleId": "glassy-waves-bbva-credito-25",
+      "percentage": 25,
       "cards": [
         "bbva-credito",
         "bbva-gold"
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/glassy-waves.html",
       "ok": true,
-      "evidence": "BBVA (Glassy Waves): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-02-28)\""
+      "evidence": "BBVA (Glassy Waves): \"25% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-24)\""
     },
     {
       "merchant": "Optica Ernst",
@@ -14840,7 +14840,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (El viejo Tonel): \"25% de ahorro con tarjetas Platinum, Infinite, Gold y débito Premium\""
+      "evidence": "Scotiabank (El viejo Tonel): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
     },
     {
       "merchant": "El viejo Tonel",
@@ -14852,7 +14852,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (El viejo Tonel): \"15% de ahorro tarjetas de crédito y débito\""
+      "evidence": "Scotiabank (El viejo Tonel): \"15% de ahorro con tarjetas de Crédito y Débito\""
     },
     {
       "merchant": "Oneill",
@@ -23880,6 +23880,650 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Araza.html",
       "ok": true,
       "evidence": "BBVA (Arazá): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-11-30)\""
+    },
+    {
+      "merchant": "Farmacia del Parque y Brisan",
+      "ruleId": "farmacia-del-parque-y-brisan-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html",
+      "ok": true,
+      "evidence": "BBVA (Farmacia del Parque y Brisan): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+    },
+    {
+      "merchant": "Farmacia del Parque y Brisan",
+      "ruleId": "farmacia-del-parque-y-brisan-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html",
+      "ok": true,
+      "evidence": "BBVA (Farmacia del Parque y Brisan): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+    },
+    {
+      "merchant": "Carrera San Fernando",
+      "ruleId": "carrera-san-fernando-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Carrera San Fernando): \"15% de ahorro en tu inscripción con tus tarjetas Scotiabank\""
+    },
+    {
+      "merchant": "Torneo de Golf",
+      "ruleId": "torneo-de-golf-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Torneo de Golf): \"15% de ahorro en tu inscripción con tus tarjetas Scotiabank\""
+    },
+    {
+      "merchant": "Concierto de la Sierra",
+      "ruleId": "concierto-de-la-sierra-scotiabank-gold-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Concierto de la Sierra): \"15% de ahorro con tarjetas de crédito Infinite y The Platinum Card American Express\""
+    },
+    {
+      "merchant": "Carrera 5 Millas",
+      "ruleId": "carrera-5-millas-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Carrera 5 Millas): \"15% de ahorro en tu inscripción con tus tarjetas Scotiabank\""
+    },
+    {
+      "merchant": "25% de ahorro con Amex",
+      "ruleId": "25-de-ahorro-con-amex-scotiabank-credito-go-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (25% de ahorro con Amex): \"25% de ahorro con Amex. PENDIENTE TEXTO\""
+    },
+    {
+      "merchant": "La Birra",
+      "ruleId": "la-birra-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (La Birra): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "La Birra",
+      "ruleId": "la-birra-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (La Birra): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Focaccia",
+      "ruleId": "focaccia-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Focaccia): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Focaccia",
+      "ruleId": "focaccia-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Focaccia): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "La Corniche",
+      "ruleId": "la-corniche-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (La Corniche): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "La Corniche",
+      "ruleId": "la-corniche-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (La Corniche): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Silvestre",
+      "ruleId": "silvestre-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Silvestre): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Silvestre",
+      "ruleId": "silvestre-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Silvestre): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Parador Olaf",
+      "ruleId": "parador-olaf-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Parador Olaf): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Parador Olaf",
+      "ruleId": "parador-olaf-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Parador Olaf): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Costero Beach Club | Parador 31 La Mansa",
+      "ruleId": "costero-beach-club-parador-31-la-mansa-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Costero Beach Club | Parador 31 La Mansa): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Costero Beach Club | Parador 31 La Mansa",
+      "ruleId": "costero-beach-club-parador-31-la-mansa-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Costero Beach Club | Parador 31 La Mansa): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Humos",
+      "ruleId": "humos-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Humos): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Humos",
+      "ruleId": "humos-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Humos): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Patio del Puerto",
+      "ruleId": "patio-del-puerto-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Patio del Puerto): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Patio del Puerto",
+      "ruleId": "patio-del-puerto-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Patio del Puerto): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Panko",
+      "ruleId": "panko-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Panko): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Panko",
+      "ruleId": "panko-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Panko): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Bar de Playa Nanda",
+      "ruleId": "bar-de-playa-nanda-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Bar de Playa Nanda): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Bar de Playa Nanda",
+      "ruleId": "bar-de-playa-nanda-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Bar de Playa Nanda): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Rosie´s Café",
+      "ruleId": "rosie-s-cafe-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rosie´s Café): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Rosie´s Café",
+      "ruleId": "rosie-s-cafe-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Rosie´s Café): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Majuga",
+      "ruleId": "majuga-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Majuga): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Majuga",
+      "ruleId": "majuga-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Majuga): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Las Ánimas Casa de Campo",
+      "ruleId": "las-animas-casa-de-campo-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Las Ánimas Casa de Campo): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Las Ánimas Casa de Campo",
+      "ruleId": "las-animas-casa-de-campo-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Las Ánimas Casa de Campo): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Casa Pharos",
+      "ruleId": "casa-pharos-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Casa Pharos): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Casa Pharos",
+      "ruleId": "casa-pharos-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Casa Pharos): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Leonardo Etxea",
+      "ruleId": "leonardo-etxea-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Leonardo Etxea): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Leonardo Etxea",
+      "ruleId": "leonardo-etxea-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Leonardo Etxea): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Budy Burger",
+      "ruleId": "budy-burger-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Budy Burger): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Budy Burger",
+      "ruleId": "budy-burger-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Budy Burger): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Ambar",
+      "ruleId": "ambar-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Ambar): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Ambar",
+      "ruleId": "ambar-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Ambar): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Fiestas 2026",
+      "ruleId": "fiestas-2026-oca-credito-20",
+      "percentage": 20,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Fiestas 2026): \"Hasta 20% dto. + 12 cuotas* — Hasta 20% de dto. + 12 cuotas* en los comercios adheridos. Válido del 14 al 20 de diciembre del 2026, para compras realizadas con tarjetas de crédito . *12 cuotas válido exclusivam\""
+    },
+    {
+      "merchant": "Bela TC Fiestas",
+      "ruleId": "bela-tc-fiestas-oca-credito-20",
+      "percentage": 20,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Bela TC Fiestas): \"20% de dto. + 12 cuotas* — 20% de descuento con tarjetas de crédito + 12 cuotas* en Bela del 14 al 20 de diciembre del 2026. El descuento se verá reflejado en el punto de venta. Sin tope . *Las 12 cuotas son\""
+    },
+    {
+      "merchant": "Divino TC Fiestas",
+      "ruleId": "divino-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Divino TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Divino, del 14 al 20 de diciembre del 2026. El tope de descuento es de $4.000 por cuenta y se verá reflejado en el estado d\""
+    },
+    {
+      "merchant": "LOi TC Fiestas",
+      "ruleId": "loi-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (LOi TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en LOI del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estado de cu\""
+    },
+    {
+      "merchant": "Emporio del Hogar TC Fiestas",
+      "ruleId": "emporio-del-hogar-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Emporio del Hogar TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en El Emporio del Hogar, del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado \""
+    },
+    {
+      "merchant": "Mi Belleza TC Fiestas",
+      "ruleId": "mi-belleza-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Mi Belleza TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Mi Belleza del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estad\""
+    },
+    {
+      "merchant": "Buho Store TC Fiestas",
+      "ruleId": "buho-store-tc-fiestas-oca-credito-20",
+      "percentage": 20,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Buho Store TC Fiestas): \"20% de dto. + 12 cuotas* en compras web — 20% de descuento con tarjetas de crédito + 12 cuotas* en Búho Store del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estad\""
+    },
+    {
+      "merchant": "Electroventas TC Fiestas",
+      "ruleId": "electroventas-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Electroventas TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Electroventas del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el es\""
+    },
+    {
+      "merchant": "Librería Pocho Fiestas",
+      "ruleId": "libreria-pocho-fiestas-oca-credito-20",
+      "percentage": 20,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Librería Pocho Fiestas): \"20% de dto. + 12 cuotas* — 20% de descuento con tarjetas de crédito + 12 cuotas* en Librería Pocho del 14 al 20 de diciembre del 2026. El descuento se verá reflejado en el estado de cuenta . *Las 12 cuotas s\""
+    },
+    {
+      "merchant": "Wisly TC Fiestas",
+      "ruleId": "wisly-tc-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Wisly TC Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Wisly, del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estado de\""
+    },
+    {
+      "merchant": "Cartoons Fiestas",
+      "ruleId": "cartoons-fiestas-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Cartoons Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Cartoons del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estado \""
     }
   ]
 }
