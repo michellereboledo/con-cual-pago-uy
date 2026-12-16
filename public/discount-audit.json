@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-15T03:03:08.248Z",
-  "candidateRules": 1970,
-  "verifiedRules": 1970,
+  "auditedAtISO": "2026-12-16T02:45:52.731Z",
+  "candidateRules": 1974,
+  "verifiedRules": 1974,
   "droppedRules": 0,
-  "merchants": 1142,
+  "merchants": 1143,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 461,
+    "SCOTIA": 465,
     "SANTANDER": 282
   },
   "rules": [
@@ -6813,6 +6813,31 @@
       "evidence": "Itaú lista \"Sacromonte\" bajo \"25% menos\" en restaurantespersonalbank.html"
     },
     {
+      "merchant": "Sacromonte",
+      "ruleId": "sacromonte-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Sacromonte): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Sacromonte",
+      "ruleId": "sacromonte-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Sacromonte): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
       "merchant": "Salón Número 3",
       "ruleId": "salon-numero-3-itau-personal-bank-25",
       "percentage": 25,
@@ -12914,7 +12939,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Chelato.html",
       "ok": true,
-      "evidence": "BBVA (Chelato): \"50% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-11-30)\""
+      "evidence": "BBVA (Chelato): \"50% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-05-31)\""
     },
     {
       "merchant": "Chelato",
@@ -12927,7 +12952,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Chelato.html",
       "ok": true,
-      "evidence": "BBVA (Chelato): \"30% Off con Tarjetas de Débito · 30% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-11-30)\""
+      "evidence": "BBVA (Chelato): \"30% Off con Tarjetas de Débito · 30% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-05-31)\""
     },
     {
       "merchant": "Deseo´s",
@@ -13453,7 +13478,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Rumba.html",
       "ok": true,
-      "evidence": "BBVA (Rumba): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Rumba): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Rumba",
@@ -13465,7 +13490,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Rumba.html",
       "ok": true,
-      "evidence": "BBVA (Rumba): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Rumba): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Eko Varmo",
@@ -16675,7 +16700,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (El Portón): \"15% de ahorro con tarjetas de crédito y débito\""
+      "evidence": "Scotiabank (El Portón): \"15% de ahorro con tarjetas de crédito y d��bito\""
     },
     {
       "merchant": "Zule | Panadería y Café",
@@ -23891,7 +23916,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html",
       "ok": true,
-      "evidence": "BBVA (Farmacia del Parque y Brisan): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Farmacia del Parque y Brisan): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Farmacia del Parque y Brisan",
@@ -23904,7 +23929,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-del-parque.html",
       "ok": true,
-      "evidence": "BBVA (Farmacia del Parque y Brisan): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Farmacia del Parque y Brisan): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Carrera San Fernando",
@@ -24524,6 +24549,31 @@
       "url": "https://oca.uy/beneficios/",
       "ok": true,
       "evidence": "OCA (Cartoons Fiestas): \"10% de dto. + 12 cuotas* — 10% de descuento con tarjetas de crédito + 12 cuotas* en Cartoons del 14 al 20 de diciembre del 2026. El tope de descuento es de $3.000 por cuenta y se verá reflejado en el estado \""
+    },
+    {
+      "merchant": "Buddy Burger",
+      "ruleId": "buddy-burger-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Buddy Burger): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Buddy Burger",
+      "ruleId": "buddy-burger-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Buddy Burger): \"15% de ahorro con tarjetas de Crédito y Débito\""
     }
   ]
 }
