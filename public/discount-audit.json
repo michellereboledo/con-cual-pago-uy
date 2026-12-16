@@ -1,5 +1,5 @@
 {
-  "auditedAtISO": "2026-12-16T02:45:52.731Z",
+  "auditedAtISO": "2026-12-16T17:44:19.290Z",
   "candidateRules": 1974,
   "verifiedRules": 1974,
   "droppedRules": 0,
@@ -10070,7 +10070,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/tienda-oficial-penarol.html",
       "ok": true,
-      "evidence": "BBVA (Tienda Oficial Peñarol): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Tienda Oficial Peñarol): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Joséphine",
@@ -11770,7 +11770,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/entradas-penarol.html",
       "ok": true,
-      "evidence": "BBVA (Peñarol - Entradas de Campeonato Uruguayo): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Peñarol - Entradas de Campeonato Uruguayo): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Miyagi Sushi",
@@ -12571,7 +12571,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-indumentaria.html",
       "ok": true,
-      "evidence": "BBVA (Tienda Oficial Club Nacional de Football): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Tienda Oficial Club Nacional de Football): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Dufour rural",
@@ -13807,7 +13807,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-Abono.html",
       "ok": true,
-      "evidence": "BBVA (Nacional - Descuento en abonos de básquetbol): \"10% Off con en los abonos para la Liga Uruguaya de Básquetbol con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Nacional - Descuento en abonos de básquetbol): \"10% Off con en los abonos para la Liga Uruguaya de Básquetbol con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Restaurante Jardín",
@@ -14009,7 +14009,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Mundo-Didactico.html",
       "ok": true,
-      "evidence": "BBVA (Mundo Didáctico): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Mundo Didáctico): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Mundo Didáctico",
@@ -14021,7 +14021,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Mundo-Didactico.html",
       "ok": true,
-      "evidence": "BBVA (Mundo Didáctico): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Mundo Didáctico): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Peñarol - Descuento en compra y renovación de butacas",
@@ -14035,7 +14035,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/penarol-butaca.html",
       "ok": true,
-      "evidence": "BBVA (Peñarol - Descuento en compra y renovación de butacas): \"10% Off con en la compra de butacas con Tarjetas de crédito BBVA Club Atlético Peñarol (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Peñarol - Descuento en compra y renovación de butacas): \"10% Off con en la compra de butacas con Tarjetas de crédito BBVA Club Atlético Peñarol (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "City Fitness",
@@ -16700,7 +16700,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (El Portón): \"15% de ahorro con tarjetas de crédito y d��bito\""
+      "evidence": "Scotiabank (El Portón): \"15% de ahorro con tarjetas de crédito y débito\""
     },
     {
       "merchant": "Zule | Panadería y Café",
