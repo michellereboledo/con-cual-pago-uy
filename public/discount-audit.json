@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-16T17:44:19.290Z",
-  "candidateRules": 1974,
-  "verifiedRules": 1974,
+  "auditedAtISO": "2026-12-17T13:56:06.555Z",
+  "candidateRules": 1975,
+  "verifiedRules": 1975,
   "droppedRules": 0,
-  "merchants": 1143,
+  "merchants": 1144,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 465,
+    "SCOTIA": 466,
     "SANTANDER": 282
   },
   "rules": [
@@ -24574,6 +24574,21 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (Buddy Burger): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Tu Verano Amex",
+      "ruleId": "tu-verano-amex-scotiabank-credito-go-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Tu Verano Amex): \"25% off con **todas las tarjetas American Express del mundo**, en comercios participantes\""
     }
   ]
 }
