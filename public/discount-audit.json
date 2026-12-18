@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-17T13:56:06.555Z",
-  "candidateRules": 1975,
-  "verifiedRules": 1975,
+  "auditedAtISO": "2026-12-18T13:33:36.805Z",
+  "candidateRules": 1980,
+  "verifiedRules": 1980,
   "droppedRules": 0,
-  "merchants": 1144,
+  "merchants": 1147,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 466,
+    "SCOTIA": 471,
     "SANTANDER": 282
   },
   "rules": [
@@ -16750,7 +16750,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (Bodega Bouza): \"15% de ahorro con tarjetas de crédito y débito\""
+      "evidence": "Scotiabank (Bodega Bouza): \"15% de ahorro con tarjetas de crédito y d��bito\""
     },
     {
       "merchant": "Rigor",
@@ -24588,7 +24588,70 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (Tu Verano Amex): \"25% off con **todas las tarjetas American Express del mundo**, en comercios participantes\""
+      "evidence": "Scotiabank (TU VERANO AMEX): \"25% off con todas las tarjetas American Express del mundo, **en restaurantes seleccionados.**\""
+    },
+    {
+      "merchant": "Napoleón",
+      "ruleId": "napoleon-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Napoleón): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Napoleón",
+      "ruleId": "napoleon-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Napoleón): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "VISA INFINITE SCOTIA",
+      "ruleId": "visa-infinite-scotia-scotiabank-gold-30",
+      "percentage": 30,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (VISA INFINITE SCOTIA): \"30% Off en todos los restaurantes de Uruguay **pagando con Visa Infinite de Scotia** desde tu celular\""
+    },
+    {
+      "merchant": "Nama Sushi",
+      "ruleId": "nama-sushi-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Nama Sushi): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Nama Sushi",
+      "ruleId": "nama-sushi-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Nama Sushi): \"15% de ahorro con tarjetas de Crédito y Débito\""
     }
   ]
 }
