@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-18T13:33:36.805Z",
-  "candidateRules": 1980,
-  "verifiedRules": 1980,
+  "auditedAtISO": "2026-12-19T12:53:55.465Z",
+  "candidateRules": 1982,
+  "verifiedRules": 1982,
   "droppedRules": 0,
-  "merchants": 1147,
+  "merchants": 1148,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 471,
+    "SCOTIA": 473,
     "SANTANDER": 282
   },
   "rules": [
@@ -11831,7 +11831,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/puertito-don-anselmo.html",
       "ok": true,
-      "evidence": "BBVA (Restaurante Puertito Don Anselmo): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Restaurante Puertito Don Anselmo): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-04-04)\""
     },
     {
       "merchant": "Restaurante Puertito Don Anselmo",
@@ -11844,7 +11844,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/puertito-don-anselmo.html",
       "ok": true,
-      "evidence": "BBVA (Restaurante Puertito Don Anselmo): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Restaurante Puertito Don Anselmo): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-04-04)\""
     },
     {
       "merchant": "Miércoles 25% en BAS",
@@ -16750,7 +16750,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (Bodega Bouza): \"15% de ahorro con tarjetas de crédito y d��bito\""
+      "evidence": "Scotiabank (Bodega Bouza): \"15% de ahorro con tarjetas de crédito y débito\""
     },
     {
       "merchant": "Rigor",
@@ -23530,7 +23530,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/MVC.html",
       "ok": true,
-      "evidence": "BBVA (MVC): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (MVC): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-03-31)\""
     },
     {
       "merchant": "MVC",
@@ -23542,7 +23542,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/MVC.html",
       "ok": true,
-      "evidence": "BBVA (MVC): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (MVC): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-03-31)\""
     },
     {
       "merchant": "Mint",
@@ -24652,6 +24652,31 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (Nama Sushi): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "Adokin",
+      "ruleId": "adokin-scotiabank-gold-25",
+      "percentage": 25,
+      "cards": [
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Adokin): \"25% de ahorro con tarjetas de Crédito Platinum, Infinite, Gold y Débito Premium\""
+    },
+    {
+      "merchant": "Adokin",
+      "ruleId": "adokin-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-debito"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Adokin): \"15% de ahorro con tarjetas de Crédito y Débito\""
     }
   ]
 }
