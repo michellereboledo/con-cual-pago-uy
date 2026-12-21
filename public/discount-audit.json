@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-20T12:59:23.190Z",
-  "candidateRules": 1982,
-  "verifiedRules": 1982,
+  "auditedAtISO": "2026-12-21T16:29:50.319Z",
+  "candidateRules": 1983,
+  "verifiedRules": 1983,
   "droppedRules": 0,
-  "merchants": 1148,
+  "merchants": 1149,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 470,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 473,
+    "SCOTIA": 474,
     "SANTANDER": 282
   },
   "rules": [
@@ -24677,6 +24677,20 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (Adokin): \"15% de ahorro con tarjetas de Crédito y Débito\""
+    },
+    {
+      "merchant": "PedidosYA Restaurantes",
+      "ruleId": "pedidosya-restaurantes-scotiabank-credito-go-10",
+      "percentage": 10,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (PedidosYA Restaurantes): \"10% de ahorro con tarjetas de crédito\""
     }
   ]
 }
