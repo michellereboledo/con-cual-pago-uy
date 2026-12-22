@@ -1,13 +1,13 @@
 {
-  "auditedAtISO": "2026-12-21T16:29:50.319Z",
-  "candidateRules": 1983,
-  "verifiedRules": 1983,
+  "auditedAtISO": "2026-12-22T14:44:45.638Z",
+  "candidateRules": 1988,
+  "verifiedRules": 1988,
   "droppedRules": 0,
-  "merchants": 1149,
+  "merchants": 1152,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
-    "BBVA": 470,
+    "BBVA": 475,
     "MIDINERO": 2,
     "ITAU": 668,
     "SCOTIA": 474,
@@ -9456,7 +9456,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/opticas/Sunglass_Hut.html",
       "ok": true,
-      "evidence": "BBVA (Sunglass Hut): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Sunglass Hut): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Sunglass Hut",
@@ -9468,7 +9468,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/opticas/Sunglass_Hut.html",
       "ok": true,
-      "evidence": "BBVA (Sunglass Hut): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Sunglass Hut): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Zanti Pizza",
@@ -11349,7 +11349,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/a-la-par.html",
       "ok": true,
-      "evidence": "BBVA (A la Par): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (A la Par): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "A la Par",
@@ -11362,7 +11362,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/a-la-par.html",
       "ok": true,
-      "evidence": "BBVA (A la Par): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (A la Par): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Alimentos Congelados Marmatu",
@@ -11731,7 +11731,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/la-pasiva.html",
       "ok": true,
-      "evidence": "BBVA (Restaurante La Pasiva Roosevelt): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Restaurante La Pasiva Roosevelt): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-07-31)\""
     },
     {
       "merchant": "Restaurante La Pasiva Roosevelt",
@@ -11744,7 +11744,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/la-pasiva.html",
       "ok": true,
-      "evidence": "BBVA (Restaurante La Pasiva Roosevelt): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Restaurante La Pasiva Roosevelt): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-07-31)\""
     },
     {
       "merchant": "NIVAL",
@@ -13780,7 +13780,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/il-capo-de-la-pizza.html",
       "ok": true,
-      "evidence": "BBVA (Pizzeria Il Capo della Pizza): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Pizzeria Il Capo della Pizza): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Pizzeria Il Capo della Pizza",
@@ -13793,7 +13793,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/il-capo-de-la-pizza.html",
       "ok": true,
-      "evidence": "BBVA (Pizzeria Il Capo della Pizza): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Pizzeria Il Capo della Pizza): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Nacional - Descuento en abonos de básquetbol",
@@ -13844,7 +13844,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/opticas/optica-grandvision.html",
       "ok": true,
-      "evidence": "BBVA (Óptica GrandVisión): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Óptica GrandVisión): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Óptica GrandVisión",
@@ -13856,7 +13856,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/opticas/optica-grandvision.html",
       "ok": true,
-      "evidence": "BBVA (Óptica GrandVisión): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Óptica GrandVisión): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Abtour Turismo Nacional",
@@ -13947,7 +13947,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/librerias-y-papelerias/el-yelmo-de-mambrino.html",
       "ok": true,
-      "evidence": "BBVA (El Yelmo de Mambrino): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (El Yelmo de Mambrino): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "El Yelmo de Mambrino",
@@ -13959,7 +13959,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/librerias-y-papelerias/el-yelmo-de-mambrino.html",
       "ok": true,
-      "evidence": "BBVA (El Yelmo de Mambrino): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (El Yelmo de Mambrino): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Office Center",
@@ -14121,7 +14121,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/otros/alianza-cultural-Uruguay-EstadosUnidos.html",
       "ok": true,
-      "evidence": "BBVA (Alianza Cultural Uruguay - Estados Unidos): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas · 20% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Alianza Cultural Uruguay - Estados Unidos): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas · 20% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Portisur",
@@ -23554,7 +23554,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Mint.html",
       "ok": true,
-      "evidence": "BBVA (Mint): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Mint): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Mint",
@@ -23567,7 +23567,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Mint.html",
       "ok": true,
-      "evidence": "BBVA (Mint): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Mint): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Parador La Balsa",
@@ -23579,7 +23579,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/parador-la-balsa.html",
       "ok": true,
-      "evidence": "BBVA (Parador La Balsa): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Parador La Balsa): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Parador La Balsa",
@@ -23592,7 +23592,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/parador-la-balsa.html",
       "ok": true,
-      "evidence": "BBVA (Parador La Balsa): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Parador La Balsa): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Amici",
@@ -23629,7 +23629,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/serlux.html",
       "ok": true,
-      "evidence": "BBVA (Serlux): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Serlux): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Serlux",
@@ -23641,7 +23641,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/serlux.html",
       "ok": true,
-      "evidence": "BBVA (Serlux): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Serlux): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Pueblo Tannat",
@@ -23727,7 +23727,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-parque-miramar.html",
       "ok": true,
-      "evidence": "BBVA (Farmacia Parque Miramar): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Farmacia Parque Miramar): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-02-28)\""
     },
     {
       "merchant": "Farmacia Parque Miramar",
@@ -23740,7 +23740,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/cuidado-personal/farmacia-parque-miramar.html",
       "ok": true,
-      "evidence": "BBVA (Farmacia Parque Miramar): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
+      "evidence": "BBVA (Farmacia Parque Miramar): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-02-28)\""
     },
     {
       "merchant": "Parrillada lo de Romero",
@@ -24691,6 +24691,69 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (PedidosYA Restaurantes): \"10% de ahorro con tarjetas de crédito\""
+    },
+    {
+      "merchant": "Dandy Beach",
+      "ruleId": "dandy-beach-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/dandy-beach.html",
+      "ok": true,
+      "evidence": "BBVA (Dandy Beach): \"30% Off con Tarjetas de Crédito Infinite (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Dandy Beach",
+      "ruleId": "dandy-beach-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/dandy-beach.html",
+      "ok": true,
+      "evidence": "BBVA (Dandy Beach): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Visa Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Carboni",
+      "ruleId": "carboni-bbva-credito-15",
+      "percentage": 15,
+      "cards": [
+        "bbva-credito",
+        "bbva-gold",
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/Carboni.html",
+      "ok": true,
+      "evidence": "BBVA (Carboni): \"15% Off con Tarjetas de Crédito Internacional, Oro, Pymes, Corporativas, Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Carmela Store",
+      "ruleId": "carmela-store-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/carmela-store.html",
+      "ok": true,
+      "evidence": "BBVA (Carmela Store): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Carmela Store",
+      "ruleId": "carmela-store-bbva-credito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/carmela-store.html",
+      "ok": true,
+      "evidence": "BBVA (Carmela Store): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
     }
   ]
 }

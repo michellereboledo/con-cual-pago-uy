@@ -2526,5 +2526,29 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-15T03:03:08.248Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/dandy-beach.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "4730585ed01920564eeef257989b4b9d547a2ee77797a0740fc22fb678a67d5e",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-22T14:44:45.638Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/hogar-y-decoracion/Carboni.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "61e161025d5439a12ea723825e612fc2267a929eb7a09d03d919245f4ddd277e",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-22T14:44:45.638Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/carmela-store.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "374fe8747a6bfd46ef181d8efdc5a0c4aaf90925d21c324b72f9d14bbb785542",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-22T14:44:45.638Z"
   }
 }
