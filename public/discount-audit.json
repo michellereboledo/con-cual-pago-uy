@@ -1,16 +1,16 @@
 {
-  "auditedAtISO": "2026-12-22T14:44:45.638Z",
-  "candidateRules": 1988,
-  "verifiedRules": 1988,
+  "auditedAtISO": "2026-12-23T14:34:46.914Z",
+  "candidateRules": 1989,
+  "verifiedRules": 1989,
   "droppedRules": 0,
-  "merchants": 1152,
+  "merchants": 1153,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
     "BBVA": 475,
     "MIDINERO": 2,
     "ITAU": 668,
-    "SCOTIA": 474,
+    "SCOTIA": 475,
     "SANTANDER": 282
   },
   "rules": [
@@ -10060,8 +10060,8 @@
     },
     {
       "merchant": "Tienda Oficial Peñarol",
-      "ruleId": "tienda-oficial-penarol-bbva-credito-10",
-      "percentage": 10,
+      "ruleId": "tienda-oficial-penarol-bbva-credito-20",
+      "percentage": 20,
       "cards": [
         "bbva-credito",
         "bbva-gold",
@@ -10070,7 +10070,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/tienda-oficial-penarol.html",
       "ok": true,
-      "evidence": "BBVA (Tienda Oficial Peñarol): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2027-12-31)\""
+      "evidence": "BBVA (Tienda Oficial Peñarol): \"20% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Atlético Peñarol (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Joséphine",
@@ -12571,7 +12571,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/vida-activa/nacional-indumentaria.html",
       "ok": true,
-      "evidence": "BBVA (Tienda Oficial Club Nacional de Football): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2027-12-31)\""
+      "evidence": "BBVA (Tienda Oficial Club Nacional de Football): \"10% Off con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football · 10% Off con adicional del 17/12 al 24/12 con Tarjetas de Crédito Internacionales, Oro y Platinum BBVA Club Nacional de Football (Vigencia: 2027-12-31)\""
     },
     {
       "merchant": "Dufour rural",
@@ -24754,6 +24754,20 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/moda/carmela-store.html",
       "ok": true,
       "evidence": "BBVA (Carmela Store): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Kolher",
+      "ruleId": "kolher-scotiabank-credito-go-15",
+      "percentage": 15,
+      "cards": [
+        "scotia-credito-go",
+        "scotia-gold",
+        "scotia-platinum",
+        "scotia-platinum-infinite"
+      ],
+      "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
+      "ok": true,
+      "evidence": "Scotiabank (Kolher): \"15% de ahorro con tarjetas de crédito, 12 cuotas sin recargo en pesos y dólares\""
     }
   ]
 }
