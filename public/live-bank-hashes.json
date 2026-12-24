@@ -2550,5 +2550,21 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-22T14:44:45.638Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/boteco-del-diablo.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "076e88db11dd1e0d9223d3e45ee902bfcd9070d32f6499c51652def8d9facf5d",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-24T14:34:59.553Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/la-bohemia.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "2a95e196ca6d00cb030e2e95a9a3bdea0efc4e92aae9869db2e269da870cf7a4",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-24T14:34:59.553Z"
   }
 }

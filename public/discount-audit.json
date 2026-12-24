@@ -1,13 +1,13 @@
 {
-  "auditedAtISO": "2026-12-23T14:34:46.914Z",
-  "candidateRules": 1989,
-  "verifiedRules": 1989,
+  "auditedAtISO": "2026-12-24T14:34:59.553Z",
+  "candidateRules": 1993,
+  "verifiedRules": 1993,
   "droppedRules": 0,
-  "merchants": 1153,
+  "merchants": 1155,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 59,
-    "BBVA": 475,
+    "BBVA": 479,
     "MIDINERO": 2,
     "ITAU": 668,
     "SCOTIA": 475,
@@ -23972,7 +23972,7 @@
       ],
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
-      "evidence": "Scotiabank (Concierto de la Sierra): \"15% de ahorro con tarjetas de crédito Infinite y The Platinum Card American Express\""
+      "evidence": "Scotiabank (Concierto de la Sierra): \"15% de ahorro con The Platinum Card American Express\""
     },
     {
       "merchant": "Carrera 5 Millas",
@@ -24768,6 +24768,56 @@
       "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Beneficios/default",
       "ok": true,
       "evidence": "Scotiabank (Kolher): \"15% de ahorro con tarjetas de crédito, 12 cuotas sin recargo en pesos y dólares\""
+    },
+    {
+      "merchant": "Boteco del Diablo",
+      "ruleId": "boteco-del-diablo-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/boteco-del-diablo.html",
+      "ok": true,
+      "evidence": "BBVA (Boteco del Diablo): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2028-11-30)\""
+    },
+    {
+      "merchant": "Boteco del Diablo",
+      "ruleId": "boteco-del-diablo-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/boteco-del-diablo.html",
+      "ok": true,
+      "evidence": "BBVA (Boteco del Diablo): \"20% Off con Tarjetas de Débito&#xfeff; · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2028-11-30)\""
+    },
+    {
+      "merchant": "La Bohemia",
+      "ruleId": "la-bohemia-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/la-bohemia.html",
+      "ok": true,
+      "evidence": "BBVA (La Bohemia): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2028-11-30)\""
+    },
+    {
+      "merchant": "La Bohemia",
+      "ruleId": "la-bohemia-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/la-bohemia.html",
+      "ok": true,
+      "evidence": "BBVA (La Bohemia): \"20% Off con Tarjetas de Débito&#xfeff; · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2028-11-30)\""
     }
   ]
 }
