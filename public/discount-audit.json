@@ -1,5 +1,5 @@
 {
-  "auditedAtISO": "2026-12-24T14:34:59.553Z",
+  "auditedAtISO": "2026-12-25T14:28:01.212Z",
   "candidateRules": 1993,
   "verifiedRules": 1993,
   "droppedRules": 0,
@@ -13478,7 +13478,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Rumba.html",
       "ok": true,
-      "evidence": "BBVA (Rumba): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-31)\""
+      "evidence": "BBVA (Rumba): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2026-12-31)\""
     },
     {
       "merchant": "Rumba",
@@ -13490,7 +13490,7 @@
       ],
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/mundo-infantil/Rumba.html",
       "ok": true,
-      "evidence": "BBVA (Rumba): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
+      "evidence": "BBVA (Rumba): \"20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2026-12-31)\""
     },
     {
       "merchant": "Eko Varmo",
