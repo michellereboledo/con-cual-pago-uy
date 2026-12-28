@@ -2566,5 +2566,45 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-24T14:34:59.553Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Tu_Rincon_de_Dulces.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "9897b79100201e63d8b901f657e2687040144a0a4bf0171953841f006d749cb8",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-28T17:26:32.483Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Bonus_Gluten_Free.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "8cfbacc15ba9daaa3703d7d4c4d2fd5568bf906447f6333b1f06fa78e26cb89d",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-28T17:26:32.483Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Coccole.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "0e8eacaf78f5e94cd0dcf2bc4111318419864ff16d30cac88e9f3379c03c2d6c",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-28T17:26:32.483Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/BO_cafe.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "4f4f7d4468d522a0bba8700f4f14232c6d0845d9a4ea4857ece3f9ca84a202b0",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-28T17:26:32.483Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Espacio_kalma.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "f2f92349c551a8ff388515f6ad7229c4bb3c4b7d67f9d5351ca2d77deefaf8e1",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2026-12-28T17:26:32.483Z"
   }
 }
