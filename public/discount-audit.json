@@ -1,12 +1,12 @@
 {
-  "auditedAtISO": "2026-12-30T14:50:37.615Z",
-  "candidateRules": 2003,
-  "verifiedRules": 2003,
+  "auditedAtISO": "2026-12-31T15:00:42.527Z",
+  "candidateRules": 2004,
+  "verifiedRules": 2004,
   "droppedRules": 0,
-  "merchants": 1160,
+  "merchants": 1161,
   "rulesByBank": {
     "BROU": 28,
-    "OCA": 59,
+    "OCA": 60,
     "BBVA": 489,
     "MIDINERO": 2,
     "ITAU": 668,
@@ -18838,7 +18838,7 @@
       ],
       "url": "https://oca.uy/beneficios/",
       "ok": true,
-      "evidence": "OCA (Bela TC): \"20% de dto. — Términos y Condiciones de la promoción . 20% de dto. todos los viernes en Bela, hasta el 31/12/2026 inclusive, pagando con tarjetas de crédito Mastercard y Visa. El descuento se re\""
+      "evidence": "OCA (Bela TC): \"20% de dto. — Términos y Condiciones de la promoción . 20% de dto. todos los viernes en Bela, hasta el 31/01/2027 inclusive, pagando con tarjetas de crédito Mastercard y Visa. El descuento se re\""
     },
     {
       "merchant": "Homeopatía Alemana",
@@ -18948,7 +18948,7 @@
       ],
       "url": "https://oca.uy/beneficios/",
       "ok": true,
-      "evidence": "OCA (Cabify Blue): \"30% de dto. en 3 viajes con el código del mes — 30% de descuento en 3 viajes al mes en Cabify pagando con OCA Blue usando el código \" OCADIC30 \". Es necesario ingresar el cupón en la App de Cabify previo a realizar el viaje. Una\""
+      "evidence": "OCA (Cabify Blue): \"30% de dto. en 3 viajes con el código del mes — 30% de descuento en 3 viajes al mes en Cabify pagando con OCA Blue usando el código \" OCAENE30 \". Es necesario ingresar el cupón en la App de Cabify previo a realizar el viaje. Una\""
     },
     {
       "merchant": "Educación",
@@ -24943,6 +24943,17 @@
       "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Espacio_kalma.html",
       "ok": true,
       "evidence": "BBVA (Espacio Kalma): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-31)\""
+    },
+    {
+      "merchant": "Bela Blue",
+      "ruleId": "bela-blue-oca-credito-10",
+      "percentage": 10,
+      "cards": [
+        "oca-credito"
+      ],
+      "url": "https://oca.uy/beneficios/",
+      "ok": true,
+      "evidence": "OCA (Bela Blue): \"10% de dto. — 10% de dto. todos los días en Bela, hasta el 31 de enero de 2027 inclusive, pagando con OCA Blue. Válido para compras realizadas en pesos. El descuento se realizará en el punto ven\""
     }
   ]
 }
