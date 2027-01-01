@@ -1,13 +1,13 @@
 {
-  "auditedAtISO": "2026-12-31T15:00:42.527Z",
-  "candidateRules": 2004,
-  "verifiedRules": 2004,
+  "auditedAtISO": "2027-01-01T15:31:07.652Z",
+  "candidateRules": 2006,
+  "verifiedRules": 2006,
   "droppedRules": 0,
-  "merchants": 1161,
+  "merchants": 1162,
   "rulesByBank": {
     "BROU": 28,
     "OCA": 60,
-    "BBVA": 489,
+    "BBVA": 491,
     "MIDINERO": 2,
     "ITAU": 668,
     "SCOTIA": 475,
@@ -24954,6 +24954,31 @@
       "url": "https://oca.uy/beneficios/",
       "ok": true,
       "evidence": "OCA (Bela Blue): \"10% de dto. — 10% de dto. todos los días en Bela, hasta el 31 de enero de 2027 inclusive, pagando con OCA Blue. Válido para compras realizadas en pesos. El descuento se realizará en el punto ven\""
+    },
+    {
+      "merchant": "Gervasio",
+      "ruleId": "gervasio-bbva-platinum-30",
+      "percentage": 30,
+      "cards": [
+        "bbva-platinum",
+        "bbva-platinum-black"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Gervasio.html",
+      "ok": true,
+      "evidence": "BBVA (Gervasio): \"30% Off con Tarjetas de Crédito Platinum, Black e Infinite (Vigencia: 2027-12-28)\""
+    },
+    {
+      "merchant": "Gervasio",
+      "ruleId": "gervasio-bbva-debito-20",
+      "percentage": 20,
+      "cards": [
+        "bbva-debito",
+        "bbva-credito",
+        "bbva-gold"
+      ],
+      "url": "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Gervasio.html",
+      "ok": true,
+      "evidence": "BBVA (Gervasio): \"20% Off con Tarjetas de Débito · 20% Off con Tarjetas de Crédito Internacional, Oro, Pymes y Corporativas (Vigencia: 2027-12-28)\""
     }
   ]
 }

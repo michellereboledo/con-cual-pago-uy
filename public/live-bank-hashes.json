@@ -2606,5 +2606,13 @@
     "bytes": 18400,
     "latencyMs": 95,
     "checkedAtISO": "2026-12-28T17:26:32.483Z"
+  },
+  "https://www.bbva.com.uy/personas/productos/tarjetas/descuentos/gastronomia/Gervasio.html": {
+    "status": 200,
+    "httpStatus": 200,
+    "sha256": "2bc13426d747bd8bf5643e6ac6b70eef5ff080e2ddcc41a1ff4c83220dac604b",
+    "bytes": 18400,
+    "latencyMs": 95,
+    "checkedAtISO": "2027-01-01T15:31:07.652Z"
   }
 }
